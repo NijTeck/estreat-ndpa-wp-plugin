@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Estreat NDPA 72-Hour Breach Clock & CAR Deadline Calculator
+ * Plugin Name: Estreat NDPA Breach Clock
  * Plugin URI:  https://estreat.ng/tools/breach-clock/
  * Description: Embeds deterministic Nigeria Data Protection Act (NDPA) 2023 72-hour WAT breach notification and GAID 2025 Article 10 Compliance Audit Return (CAR) deadline calculators via shortcodes with zero external tracking.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Estreat Solutions Limited
  * Author URI:  https://estreat.ng/
  * License:     GPLv2 or later
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'ESTREAT_NDPA_WP_VERSION', '1.0.0' );
+define( 'ESTREAT_NDPA_WP_VERSION', '1.0.1' );
 
 function estreat_ndpa_enqueue_assets() {
     wp_register_script(

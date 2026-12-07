@@ -1,10 +1,10 @@
-=== Estreat NDPA 72-Hour Breach Clock & CAR Deadline Calculator ===
+=== Estreat NDPA Breach Clock ===
 Contributors: estreatng
 Tags: ndpa, nigeria, data protection, privacy, gaid 2025
 Requires at least: 6.0
-Tested up to: 6.7
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,3 +36,8 @@ Regulatory notice: Estreat Solutions Limited is a software company in Lagos, Nig
 
 = 1.0.0 =
 * Initial release with NDPA 2023 72-hour WAT breach clock and GAID 2025 Article 10 CAR deadline shortcodes.
+
+== Changelog ==
+
+= 1.0.1 =
+* Updated Tested up to 7.1 and aligned plugin slug and text domain.
