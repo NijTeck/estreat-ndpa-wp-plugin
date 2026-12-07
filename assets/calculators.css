@@ -1,0 +1,7 @@
+.estreat-ndpa-widget { border: 1px solid #e5e5e5; background: #ffffff; color: #0a0a0a; padding: 20px; margin: 16px 0; font-family: system-ui, -apple-system, sans-serif; }
+.estreat-ndpa-widget h3 { margin: 0 0 8px 0; font-size: 18px; color: #0a0a0a; }
+.estreat-ndpa-widget label { display: block; margin: 10px 0; font-size: 14px; color: #404040; }
+.estreat-ndpa-widget input, .estreat-ndpa-widget select { display: block; margin-top: 4px; padding: 8px; border: 1px solid #d4d4d4; width: 100%; max-width: 320px; }
+.estreat-ndpa-widget .estreat-btn { margin-top: 10px; padding: 9px 16px; background: #0a0a0a; color: #ffffff; border: 0; cursor: pointer; font-weight: 600; }
+.estreat-ndpa-widget .estreat-result { margin-top: 12px; font-weight: 600; color: #0a0a0a; }
+.estreat-ndpa-widget .estreat-note { margin-top: 12px; font-size: 12px; color: #737373; }
